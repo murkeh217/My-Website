@@ -358,7 +358,7 @@
 
 @layer support.demo {
   body {
-    block-size: 100lvh;
+    block-size: 100dvh;
     display: grid;
     grid-template-rows: auto 1fr min-content;
   }
@@ -412,6 +412,7 @@
   
   .scroll--root {
     display: grid;
+    min-block-size: 0;
   }
   
   .scroll--viewport {
@@ -445,9 +446,12 @@
       }
       
       img {
+        --game-size: clamp(90px, min(70cqb, 55dvh), 520px);
         background: var(--surface-2);
-        block-size: 70cqb;
-        inline-size: auto;
+        block-size: var(--game-size);
+        inline-size: var(--game-size);
+        width: var(--game-size);
+        height: var(--game-size);
         aspect-ratio: 1;
         object-fit: cover;
         pointer-events: none;
