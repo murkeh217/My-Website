@@ -1,5 +1,8 @@
 const scroller = document.getElementById("scroller");
-const content = scroller.querySelector(".scroll--content");
+
+scroller.querySelectorAll("img").forEach((image) => {
+  image.draggable = false;
+});
 
 /* --- SOUNDS --- */
 const sounds = {
@@ -7,24 +10,62 @@ const sounds = {
   pop: new Audio("https://assets.codepen.io/2585/pop.m4a")
 };
 
-/* --- RANDOMIZE GAME TILES --- */
-const items = Array.from(content.children);
+/* --- DRAG SCROLL --- */
+let dragStartX = 0;
+let dragStartScroll = 0;
+let activePointerId = null;
+let didDrag = false;
 
-for (let i = items.length - 1; i > 0; i--) {
-  const j = Math.floor(Math.random() * (i + 1));
-  [items[i], items[j]] = [items[j], items[i]];
-}
+scroller.addEventListener("pointerdown", (event) => {
+  if (event.pointerType === "touch" || event.button !== 0) return;
 
-items.forEach(item => content.appendChild(item));
+  activePointerId = event.pointerId;
+  dragStartX = event.clientX;
+  dragStartScroll = scroller.scrollLeft;
+  didDrag = false;
+
+  scroller.classList.add("is-dragging");
+  scroller.setPointerCapture(event.pointerId);
+});
+
+scroller.addEventListener("pointermove", (event) => {
+  if (event.pointerId !== activePointerId) return;
+
+  const distance = event.clientX - dragStartX;
+  if (Math.abs(distance) > 4) didDrag = true;
+
+  scroller.scrollLeft = dragStartScroll - distance;
+});
+
+const endDrag = (event) => {
+  if (event.pointerId !== activePointerId) return;
+
+  scroller.classList.remove("is-dragging");
+  scroller.releasePointerCapture(event.pointerId);
+  activePointerId = null;
+};
+
+scroller.addEventListener("pointerup", endDrag);
+scroller.addEventListener("pointercancel", endDrag);
+
+scroller.addEventListener("click", (event) => {
+  if (!didDrag) return;
+
+  event.preventDefault();
+  event.stopPropagation();
+});
 
 /* --- CLICK SCROLL --- */
 scroller.onclick = (event) => {
-  const target = event.target.closest(".game");
+  if (didDrag) return;
 
-  if (target) {
-    scroller.scrollTo({
-      left: target.offsetLeft,
-      behavior: "smooth"
+  const item = event.target.closest(".scroll--content > li");
+
+  if (item) {
+    item.scrollIntoView({
+      behavior: "smooth",
+      block: "nearest",
+      inline: "start"
     });
   }
 };

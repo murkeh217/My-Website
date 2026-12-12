@@ -27,6 +27,15 @@
     
     overflow: auto hidden;
     overscroll-behavior-x: contain;
+    touch-action: pan-x;
+    cursor: grab;
+    user-select: none;
+    
+    &.is-dragging {
+      cursor: grabbing;
+      scroll-behavior: auto;
+      scroll-snap-type: none;
+    }
     
     padding-inline: var(--size-8);
     scroll-padding-inline: var(--size-8);
@@ -441,6 +450,9 @@
         inline-size: auto;
         aspect-ratio: 1;
         object-fit: cover;
+        pointer-events: none;
+        user-select: none;
+        -webkit-user-drag: none;
       }
     }
     
