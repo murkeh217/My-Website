@@ -230,8 +230,11 @@
     
     /* if motion is ok, animate game titles */
     figcaption {
+      position: relative;
+      z-index: 2;
+      margin-block: 0;
+
       @media (prefers-reduced-motion: no-preference) {
-        z-index: -1;
         transition: 
           translate .5s var(--ease-spring-2) .2s,
           opacity .5s var(--ease-3) .2s;
@@ -240,8 +243,8 @@
         /* if you are not snapped… then hide yo'self! */
         /* if you are snapped, stay visible! */
         @container not (scroll-state: snapped) {
-          translate: 0 50px;
-          opacity: 0;
+          translate: 0 24px;
+          opacity: 1;
         }
         /* saves from writing the out and in, 
            since in is the natural state we just tell things 
@@ -416,6 +419,8 @@
   }
   
   .scroll--viewport {
+    align-items: start;
+
     /* undo what normalize sets on the document */
     /* if not undone, webkit selectors wont match */
     scrollbar-color: auto;
@@ -446,13 +451,13 @@
       }
       
       img {
-        --game-size: clamp(90px, min(70cqb, 55dvh), 520px);
+        --game-size: clamp(120px, min(62cqb, 50dvh), 520px);
         background: var(--surface-2);
-        block-size: var(--game-size);
-        inline-size: var(--game-size);
-        width: var(--game-size);
-        height: var(--game-size);
-        aspect-ratio: 1;
+        width: var(--game-size) !important;
+        height: var(--game-size) !important;
+        max-width: none !important;
+        max-height: none !important;
+        aspect-ratio: 1 / 1;
         object-fit: cover;
         pointer-events: none;
         user-select: none;
