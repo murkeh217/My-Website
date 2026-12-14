@@ -31,12 +31,14 @@ table th, table td {
 .graph-wrapper {
   width: 100%;
   max-width: 800px;
-  margin-bottom: 0;
+  height: 569px;
+  overflow: hidden;
+  margin-bottom: 16px;
 }
 
 .graph-wrapper iframe {
   width: 100%;
-  height: 450px;
+  height: 600px;
   border: none;
   display: block;
   overflow: hidden;
