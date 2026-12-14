@@ -35,7 +35,7 @@ table th, table td {
 
 .graph-wrapper iframe {
   width: 100%;
-  height: 100vh;
+  height: 600px;
   border: none;
   display: block;
   overflow: hidden;
