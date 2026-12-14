@@ -31,6 +31,7 @@ table th, table td {
 .graph-wrapper {
   width: 100%;
   max-width: 800px;
+  margin-bottom: 0;
 }
 
 .graph-wrapper iframe {
