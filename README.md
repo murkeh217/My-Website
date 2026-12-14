@@ -2,6 +2,8 @@
 
 Premium dark portfolio built with **Next.js 16 App Router**, **React 19**, and **TypeScript**. The home page and searchable archive render through the Next.js server; React client components power the interactive project filters and archive navigation. The site expects a Node.js host such as Vercel or another Node.js service.
 
+Use Node.js 24.x for local development and deployment.
+
 ## Development
 
 ```sh
