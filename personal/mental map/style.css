@@ -36,7 +36,7 @@ table th, table td {
 
 .graph-wrapper iframe {
   width: 100%;
-  height: 600px;
+  height: 450px;
   border: none;
   display: block;
   overflow: hidden;
@@ -71,7 +71,7 @@ body {
   width: 100%;
   max-width: 1100px;
   margin: 0 auto;
-  padding: 20px;
+  padding: 0 20px 20px;
 }
 
 .focus-note {
@@ -90,15 +90,15 @@ body {
 }
 
 .job {
-  background: #e8f5e9;
+  background: #bbf7d0;
 }
 
 .unity {
-  background: #c8e6c9;
+  background: #86efac;
 }
 
 .gym {
-  background: #a5d6a7;
+  background: #4ade80;
 }
 
 @media (max-width: 600px) {
