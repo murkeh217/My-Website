@@ -8,23 +8,48 @@ body {
   display: block; /* normal flow */
 }
 
-/* Stack content vertically and center it */
-h3, table, .graph-wrapper {
-  margin: 1em auto; /* vertical spacing + horizontal centering */
-  max-width: 800px; /* optional max width */
+.graph-wrapper {
+  margin: 1em auto;
+  max-width: 800px;
 }
 
-/* Let tables fit content naturally */
+.routine-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+}
+
+.routine-category {
+  min-width: 0;
+}
+
+.routine-category h3 {
+  margin: 0 0 0.75em;
+}
+
 table {
   border-collapse: collapse;
-  width: auto; /* only as wide as content */
+  width: 100%;
+  table-layout: fixed;
 }
 
 table th, table td {
   padding: 8px;
   border: 1px solid #e6ffe6;
   text-align: left;
-  white-space: nowrap; /* prevents cells from stretching */
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.routine-category th:first-child,
+.routine-category td:first-child {
+  width: 30%;
+}
+
+.routine-category th:last-child,
+.routine-category td:last-child {
+  width: 20%;
 }
 
 /* iframe wrapper */
@@ -104,7 +129,17 @@ body {
 }
 
 @media (max-width: 600px) {
+  .routine-grid {
+    grid-template-columns: 1fr;
+  }
+
   #workspace {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .routine-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
