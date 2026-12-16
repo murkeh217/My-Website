@@ -39,7 +39,7 @@ table th, table td {
   border: 1px solid #e6ffe6;
   text-align: left;
   white-space: normal;
-  overflow-wrap: anywhere;
+  overflow-wrap: normal;
 }
 
 .routine-category th:first-child,
