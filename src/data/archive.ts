@@ -6,7 +6,7 @@ export type ArchiveCollection = {
 
 export const archiveCollections: ArchiveCollection[] = [
   { id: 'personal', label: 'PERSONAL HOME', pages: [
-    { title: 'MK avatar · video & art', path: 'personal/home/index.html' },
+    { title: 'MK avatar', path: 'personal/home/index.html' },
     { title: 'Psyche', path: 'personal/psyche/index.html' },
     { title: 'Projects', path: 'personal/projects/index.html' },
   ] },
