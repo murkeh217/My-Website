@@ -1,7 +1,7 @@
 const collections = [
   { id: 'personal', label: 'PERSONAL HOME', pages: [
     ['MK avatar · video & art', 'personal/home/index.html'],
-    ['Psyche', 'personal/mental map/index.html'],
+    ['Psyche', 'personal/psyche/index.html'],
     ['Projects', 'personal/projects/index.html'],
   ]},
   { id: 'diary', label: 'DIARY', pages: [
