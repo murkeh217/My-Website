@@ -9,6 +9,7 @@ height:100vh;
 margin:0;
 text-align:top;
 padding: 5%;
+flex-direction:column;
 }
 
 .box{
