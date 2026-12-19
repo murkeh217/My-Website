@@ -36,6 +36,7 @@ export const archiveCollections: ArchiveCollection[] = [
   ] },
   { id: 'journal', label: 'JOURNAL', pages: [
     { title: 'Cult', path: 'personal/journal/cult/index.html' },
+    { title: 'Dance', path: 'personal/journal/dance/index.html' },
     { title: 'Diet', path: 'personal/journal/diet/index.html' },
     { title: 'Directors', path: 'personal/journal/directors/index.html' },
     { title: 'Ghosts', path: 'personal/journal/ghosts/index.html' },

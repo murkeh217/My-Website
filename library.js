@@ -31,6 +31,7 @@ const collections = [
   ]},
   { id: 'journal', label: 'JOURNAL', pages: [
     ['Cult', 'personal/journal/cult/index.html'],
+    ['Dance', 'personal/journal/dance/index.html'],
     ['Diet', 'personal/journal/diet/index.html'],
     ['Directors', 'personal/journal/directors/index.html'],
     ['Ghosts', 'personal/journal/ghosts/index.html'],
