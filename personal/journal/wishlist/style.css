@@ -46,7 +46,7 @@ body {
 
 .carousel {
   width: 100%;
-  height: calc(205px * 2); /* 2 items visible */
+  height: calc(205px * 3); /* 3 items visible */
   overflow-y: auto;
   overflow-x: hidden;
   scroll-behavior: smooth;
