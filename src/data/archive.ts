@@ -40,7 +40,7 @@ export const archiveCollections: ArchiveCollection[] = [
     { title: 'Diet', path: 'personal/journal/diet/index.html' },
     { title: 'Directors', path: 'personal/journal/directors/index.html' },
     { title: 'Ghosts', path: 'personal/journal/ghosts/index.html' },
-    { title: 'Babes', path: 'personal/journal/preferences/index.html' },
+    { title: 'Girls', path: 'personal/journal/girls/index.html' },
     { title: 'Mathematics', path: 'personal/journal/math/index.html' },
     { title: 'Operating systems', path: 'personal/journal/os/index.html' },
     { title: 'Powers', path: 'personal/journal/powers/index.html' },
