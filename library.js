@@ -35,7 +35,7 @@ const collections = [
     ['Diet', 'personal/journal/diet/index.html'],
     ['Directors', 'personal/journal/directors/index.html'],
     ['Ghosts', 'personal/journal/ghosts/index.html'],
-    ['Idols', 'personal/journal/idols/index.html'],
+    ['Girls', 'personal/journal/girls/index.html'],
     ['Mathematics', 'personal/journal/math/index.html'],
     ['Operating systems', 'personal/journal/os/index.html'],
     ['Powers', 'personal/journal/powers/index.html'],

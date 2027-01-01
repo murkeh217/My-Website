@@ -18,18 +18,20 @@ const items = [
   "Silk",
   "Sakurako",
   "Jolyne",
+  "Mai"
   ];
 // Image URLs - replace with your actual image URLs
 const imageUrls = [
   "2bsexy.jpg",
   "psylocke.png",
   "rumcola.webp",
-  "eve.webp",
+  "eve.jpeg",
   "poisonivy.jpg",
   "polaris.webp",
   "silk.webp",
   "sakurako.webp",
   "jolyne.jpg",
+  "mai.jpeg"
 ];
 const container = document.querySelector(".container");
 const canvas = document.getElementById("canvas");
